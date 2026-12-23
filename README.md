@@ -12,7 +12,7 @@
 - 使用 Godot 和 Unity 制作游戏，探索不同的玩法与交互。
 - <img src="./assets/icons/ai.svg" alt="AI" width="22" height="22" /> 专业方向是人工智能。
 
-### 🎵 趣味小事
+### 🎵 兴趣爱好
 
 - 喜欢少女乐队番剧和百合番剧。
 - 喜欢术力口（VOCALOID）与虚拟歌声。
