@@ -4,7 +4,7 @@
 
 ## 🦇 你好，我是 Bat airs
 
-喜欢写代码、制作游戏，也喜欢把脑海里的点子变成能运行的小东西。
+我是 MTF 🏳️‍⚧️。喜欢写代码、制作游戏，也喜欢把脑海里的点子变成能运行的小东西。
 
 ### 🔭 我在做什么
 
@@ -17,10 +17,11 @@
 - 喜欢少女乐队番剧和百合番剧。
 - 喜欢术力口（VOCALOID）与虚拟歌声。
 - 喜欢 Minecraft、8-bit 游戏和音乐。
-- 我是 MTF 🏳️‍⚧️。
 
 <details>
 <summary>🇬🇧 English</summary>
+
+I'm an MTF trans woman 🏳️‍⚧️.
 
 ### 🔭 What I'm working on
 
@@ -33,7 +34,6 @@
 - Girl band anime and yuri anime.
 - VOCALOID and virtual singing.
 - Minecraft, 8-bit games, and music.
-- I'm an MTF trans woman 🏳️‍⚧️.
 
 </details>
 
