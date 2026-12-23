@@ -41,6 +41,7 @@
 
 <p>
   <img src="./assets/icons/cplusplus.svg" alt="C++" title="C++" width="48" height="48" />
+  <img src="./assets/icons/python.svg" alt="Python" title="Python" width="48" height="48" />
   <img src="./assets/icons/java.svg" alt="Java" title="Java" width="48" height="48" />
   <img src="./assets/icons/gdscript.svg" alt="GDScript" title="GDScript" width="48" height="48" />
   <img src="./assets/icons/html5.svg" alt="HTML" title="HTML" width="48" height="48" />
